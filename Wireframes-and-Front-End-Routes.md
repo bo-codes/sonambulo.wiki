@@ -26,10 +26,6 @@
 
 * GET "/profile/:id"
 
-### Explore Page:
-
-* GET "/explore"
-
 ### Edit A Comment -Form:
 
 * GET "/comments/:id/edit"
