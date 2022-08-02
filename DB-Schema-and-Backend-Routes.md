@@ -56,12 +56,14 @@
 
 ### Comments
 
-PUT /api/comments/:id
+#### Update Comment
 
-* Edits a comment
+* Route: "/api/comments/:comment_id"
+* Method: "PUT"
 
-DELETE /api/comments/:id
+#### Delete Comment
 
-* Deletes a comment
+* Route: "/api/comments/:comment_id"
+* Method: "DELETE"
 
 
