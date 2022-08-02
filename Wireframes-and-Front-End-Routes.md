@@ -14,10 +14,6 @@
 
 * POST "/dreams"
 
-### Individual Dream Details:
-
-* GET "/dreams/:id"
-
 ### Edit A Dream - Form:
 
 * GET "dreams/:id/edit"
@@ -34,19 +30,11 @@
 
 * GET "/explore"
 
-### Comments:
-
-* GET "/dreams/:id/comments/"
-
-### Comment-Form:
-
-* GET "/dreams/:id/comments/create"
-
 ### Edit A Comment -Form:
 
-* GET "/dreams/:id/comments/:id/edit"
+* GET "/comments/:id/edit"
 
 ### Edit A Comment - Form:
 
-* POST "/dreams/:id/comments/:id/edit"
+* POST "/comments/:id/edit"
 
