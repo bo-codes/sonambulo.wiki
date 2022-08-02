@@ -18,7 +18,7 @@ Sonambulo, a blog style social media app, is a website made for users to log and
 * Logged in users can edit and delete their own posts.
 * All users can view a sampling of the most recent posts.
 
-## 4. 
+## 4. Comments
 
 * Logged in users can post comments on posts.
 * Logged in users can edit and delete their own comments.
