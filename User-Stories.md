@@ -10,7 +10,7 @@
 ## Delete
 * As a logged in user, I can delete my account.
 
-# Post
+# Dream/Post
 
 ## Create
 * As a logged in user, I can create posts from my account.
