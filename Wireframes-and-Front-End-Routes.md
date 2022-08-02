@@ -2,7 +2,7 @@
 
 ## Wireframes
 
-### Splash Page:
+### Splash Page/Home:
 
 * GET "/"
 
