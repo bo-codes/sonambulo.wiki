@@ -1,5 +1,8 @@
 # Database Schema and Backend Routes
 
+<img width="858" alt="Screen Shot 2022-08-02 at 9 14 14 AM" src="https://user-images.githubusercontent.com/99310710/182462389-88a3c601-649a-44b9-8cc4-2554c049c35b.png">
+
+
 ## Database Schema
 
 ## Backend Routes
