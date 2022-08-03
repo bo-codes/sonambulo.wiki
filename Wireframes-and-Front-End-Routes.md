@@ -22,19 +22,19 @@
 
 ### Dream-Form:
 
-* GET "/dreams/create"
+* GET "/posts/create"
 
 ### Dreams:
 
-* POST "/dreams"
+* POST "/posts"
 
 ### Edit A Dream - Form:
 
-* GET "dreams/:id/edit"
+* GET "posts/:id/edit"
 
 ### Edit A Dream - Form:
 
-* POST "dreams/:id/edit"
+* POST "posts/:id/edit"
 
 ### User Dreamscape(Profile Page): 
 
