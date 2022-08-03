@@ -31,9 +31,9 @@
 
 ### Posts
 
-#### Create Event
+#### Create Post
 
-* Route: "/api/events/"
+* Route: "/api/posts/"
 * Method: "POST"
 
 #### Upload Image
@@ -41,19 +41,19 @@
 * Route: "/api/images/"
 * Method: "POST"
 
-#### Get Events
+#### Get Posts
 
-* Route: "/api/events/"
+* Route: "/api/posts/"
 * Method: "GET"
 
 #### Update Event
 
-* Route: "/api/events/:event_id"
+* Route: "/api/posts/:post_id"
 * Method: "PUT"
 
 #### Delete Event
 
-* Route: "/api/events/:event_id"
+* Route: "/api/posts/:post_id"
 * Method: "DELETE"
 
 
